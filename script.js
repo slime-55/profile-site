@@ -62,9 +62,7 @@ syncMenuButton();
 const intro = document.querySelector('.site-intro');
 const reducedMotion = window.matchMedia('(prefers-reduced-motion: reduce)');
 
-if (intro && (reducedMotion.matches || window.location.hash)) {
-  intro.remove();
-} else if (intro) {
+if (intro) {
   const sprinkleLayer = intro.querySelector('.site-intro__sprinkles');
   const colors = ['#f4a9bf', '#efc665', '#65c4a4', '#b49bd5', '#fffdf0', '#6a463b'];
   const count = Math.min(80, Math.max(32, Math.round(sprinkleLayer.clientWidth / 18)));
@@ -105,6 +103,6 @@ if (intro && (reducedMotion.matches || window.location.hash)) {
   const handleMotionChange = () => {
     if (reducedMotion.matches) finishIntro();
   };
-  const timer = window.setTimeout(finishIntro, 4200);
+  const timer = window.setTimeout(finishIntro, reducedMotion.matches ? 2500 : 4200);
   reducedMotion.addEventListener('change', handleMotionChange);
 }

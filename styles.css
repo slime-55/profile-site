@@ -210,7 +210,7 @@ button { font: inherit; }
 
 @media (prefers-reduced-motion: reduce) {
   :root { scroll-behavior: auto; }
-  .site-intro { display: none; animation: none; }
+  .site-intro { animation: none; }
   .site-intro__sprinkle { animation: none; }
   .sidebar__link, .work-card__heading a, .back-link, .detail__button, .case-study__back-button { transition: none; }
 }
