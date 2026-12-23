@@ -67,7 +67,7 @@ if (intro && (reducedMotion.matches || (window.location.hash && window.location.
   const chipLayer = intro.querySelector('.site-intro__chips');
   const introContent = intro.querySelector('.site-intro__content');
   const meltPath = document.getElementById('intro-melt-path');
-  const colors = ['#5e2a20', '#704434', '#8a5b48', '#4a261f'];
+  const colors = ['var(--color-chip-1)', 'var(--color-chip-2)', 'var(--color-chip-3)', 'var(--color-chip-4)'];
   const count = Math.min(58, Math.max(20, Math.round(chipLayer.clientWidth / 25)));
   const random = (min, max) => min + Math.random() * (max - min);
   const pieces = document.createDocumentFragment();
