@@ -9,6 +9,17 @@
     <script src="script.js" defer></script>
   </head>
   <body>
+    <div class="site-intro" aria-hidden="true">
+      <div class="site-intro__panel">
+        <div class="site-intro__canvas">
+          <div class="site-intro__sprinkles"></div>
+          <div class="site-intro__content">
+            <p>PORTFOLIO</p>
+            <div class="site-intro__title"><span>アイデアを、</span><span>使いたくなる体験に。</span></div>
+          </div>
+        </div>
+      </div>
+    </div>
     <div class="site-shell" id="home">
       <aside class="sidebar" aria-label="サイトナビゲーション">
         <div class="sidebar__top">
@@ -30,21 +41,11 @@
       <main class="main-content">
         <header class="topbar">
           <span>PROFILE / PORTFOLIO</span>
-          <a href="#contact">CONTACT ↗</a>
+          <div class="topbar__links">
+            <a href="https://github.com/slime-55" target="_blank" rel="noopener noreferrer" aria-label="GitHubを開く（新しいタブ）">GITHUB ↗</a>
+            <a href="#contact">CONTACT ↗</a>
+          </div>
         </header>
-
-        <section class="hero" aria-labelledby="hero-label">
-          <div class="hero__sprinkles" aria-hidden="true"></div>
-          <p class="hero__eyebrow" id="hero-label">アイデアを、使いたくなる体験に。</p>
-          <div class="hero__intro">
-            <p>大学でUXとデータサイエンスを学びながら、企画・デザイン・テクノロジーを通じて、人々の課題を解決するプロダクトづくりに取り組んでいます。</p>
-          </div>
-          <a class="hero__button" href="https://github.com/slime-55" target="_blank" rel="noopener noreferrer" aria-label="GitHubを開く（新しいタブ）">Github <span aria-hidden="true">→</span></a>
-
-          <div class="hero__portrait" aria-label="プロフィール写真">
-            <img class="hero__portrait-ring" src="assets/アイコン.png" alt="" />
-          </div>
-        </section>
 
         <section class="works" id="works" aria-labelledby="works-title">
           <div class="section-heading">

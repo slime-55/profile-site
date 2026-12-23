@@ -59,43 +59,52 @@ const sectionObserver = new IntersectionObserver((entries) => {
 sections.forEach((section) => sectionObserver.observe(section));
 syncMenuButton();
 
-const hero = document.querySelector('.hero');
-const sprinkleLayer = hero?.querySelector('.hero__sprinkles');
+const intro = document.querySelector('.site-intro');
 const reducedMotion = window.matchMedia('(prefers-reduced-motion: reduce)');
 
-if (hero && sprinkleLayer && !reducedMotion.matches) {
-  const colors = ['#edb5c0', '#f3d78b', '#94d9c3', '#c8b8df', '#ab7869'];
-  const count = Math.min(42, Math.max(20, Math.round(hero.clientWidth / 24)));
+if (intro && (reducedMotion.matches || window.location.hash)) {
+  intro.remove();
+} else if (intro) {
+  const sprinkleLayer = intro.querySelector('.site-intro__sprinkles');
+  const colors = ['#f4a9bf', '#efc665', '#65c4a4', '#b49bd5', '#fffdf0', '#6a463b'];
+  const count = Math.min(80, Math.max(32, Math.round(sprinkleLayer.clientWidth / 18)));
   const random = (min, max) => min + Math.random() * (max - min);
   const pieces = document.createDocumentFragment();
 
   for (let i = 0; i < count; i += 1) {
     const sprinkle = document.createElement('span');
-    const startAngle = random(-70, 70);
-    const spin = random(180, 460) * (Math.random() < .5 ? -1 : 1);
-    sprinkle.className = 'hero__sprinkle';
-    sprinkle.style.setProperty('--left', `${random(2, 98)}%`);
+    let left;
+    let top;
+    do {
+      left = random(1, 99);
+      top = random(-5, 95);
+    } while (left > 29 && left < 71 && top > 27 && top < 72);
+    const startAngle = random(-80, 80);
+    sprinkle.className = 'site-intro__sprinkle';
+    sprinkle.style.setProperty('--left', `${left}%`);
+    sprinkle.style.setProperty('--top', `${top}%`);
     sprinkle.style.setProperty('--width', `${random(5, 8)}px`);
-    sprinkle.style.setProperty('--length', `${random(16, 27)}px`);
+    sprinkle.style.setProperty('--length', `${random(17, 26)}px`);
     sprinkle.style.setProperty('--sprinkle-color', colors[Math.floor(Math.random() * colors.length)]);
-    sprinkle.style.setProperty('--duration', `${random(3.6, 4.2)}s`);
-    sprinkle.style.setProperty('--delay', `${random(0, .7)}s`);
-    sprinkle.style.setProperty('--drift', `${random(-42, 42)}px`);
-    sprinkle.style.setProperty('--travel', `${hero.clientHeight + 70}px`);
+    sprinkle.style.setProperty('--duration', `${random(3.2, 5.2)}s`);
+    sprinkle.style.setProperty('--delay', `${random(-3, 0)}s`);
+    sprinkle.style.setProperty('--drift', `${random(-18, 18)}px`);
     sprinkle.style.setProperty('--start-angle', `${startAngle}deg`);
-    sprinkle.style.setProperty('--end-angle', `${startAngle + spin}deg`);
+    sprinkle.style.setProperty('--end-angle', `${startAngle + random(-60, 60)}deg`);
     pieces.appendChild(sprinkle);
   }
 
   sprinkleLayer.appendChild(pieces);
-  const stopSprinkles = () => {
+  document.body.classList.add('intro-active');
+  const finishIntro = () => {
     window.clearTimeout(timer);
     reducedMotion.removeEventListener('change', handleMotionChange);
-    sprinkleLayer.remove();
+    document.body.classList.remove('intro-active');
+    intro.remove();
   };
   const handleMotionChange = () => {
-    if (reducedMotion.matches) stopSprinkles();
+    if (reducedMotion.matches) finishIntro();
   };
-  const timer = window.setTimeout(stopSprinkles, 5000);
+  const timer = window.setTimeout(finishIntro, 4200);
   reducedMotion.addEventListener('change', handleMotionChange);
 }
