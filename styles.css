@@ -264,6 +264,13 @@ button { font: inherit; }
   border-radius: 12px;
   background: var(--color-background);
 }
+/* Use the same live preview in the work-list thumbnail. */
+.profile-screen-preview--thumbnail {
+  display: block;
+  aspect-ratio: auto;
+  height: 130px;
+  border-radius: 10px;
+}
 .profile-screen-preview iframe {
   display: block;
   width: 1200px;

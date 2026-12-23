@@ -5,7 +5,7 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <meta name="description" content="プロフィールサイトの制作について紹介します。" />
     <title>プロフィールサイト | Portfolio</title>
-    <link rel="stylesheet" href="styles.css?v=profile-preview1" />
+    <link rel="stylesheet" href="styles.css?v=profile-review1" />
     <script src="script.js?v=profile-preview1" defer></script>
   </head>
   <body>
@@ -34,7 +34,13 @@
               <div><dt>想定ユーザー</dt><dd>採用担当者など、経歴や制作経験を知りたい人</dd></div>
               <div><dt>使用技術</dt><dd>HTML、CSS、JavaScript</dd></div>
             </dl>
-            <figure class="case-media case-media--hero"><!-- トップページのスクリーンショットを掲載するときは仮画像を <img class="case-media__image" src="assets/画像名" alt="プロフィールサイトのトップページ" /> に差し替えます。 --><div class="case-media__placeholder"><img src="assets/work-other.svg" alt="" /><span>トップページの画像をここに追加</span></div><figcaption>メインビジュアル用：トップページのスクリーンショット</figcaption></figure>
+            <figure class="case-media case-media--hero">
+              <div class="profile-screen-preview">
+                <iframe src="index.html?preview=1" title="プロフィールサイトの現在のトップページ" tabindex="-1" loading="lazy"></iframe>
+                <a href="index.html" target="_blank" rel="noopener noreferrer" aria-label="トップページを開く（新しいタブ）"></a>
+              </div>
+              <figcaption>トップページの実際の画面</figcaption>
+            </figure>
           </div>
 
           <section class="case-section" aria-labelledby="profile-background">
