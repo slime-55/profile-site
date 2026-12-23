@@ -22,17 +22,63 @@
       </aside>
       <main class="main-content">
         <header class="topbar"><span>PROFILE / PORTFOLIO</span><a href="index.html#contact">CONTACT ↗</a></header>
-        <article class="detail">
-          <a class="back-link" href="works.html">← 制作物一覧に戻る</a>
-          <p class="section-heading__eyebrow">01 / WORKS</p>
-          <h1>コスメ管理アプリ</h1>
-          <p class="detail__lead">コスメの使用期限や使用状況を管理するWebアプリ。自身の身近な課題をきっかけに、企画立案からFigmaを用いたUI設計、生成AIを活用した開発まで一貫して取り組みました。</p>
-          <div class="detail__visual"><!-- 実際の作品画像に差し替えるときは、このsrcを変更してください。 --><img src="assets/work-other.svg" alt="" /></div>
-          <div class="detail__facts">
-            <section><h2>きっかけと目的</h2><p>身近なコスメの使用期限や使用状況を管理したいという課題から制作しました。</p></section>
-            <section><h2>取り組み</h2><p>企画立案、Figmaを用いたUI設計、生成AIを活用した開発まで一貫して取り組みました。</p></section>
+        <article class="case-study">
+          <div class="case-hero">
+            <a class="back-link" href="works.html">← 制作物一覧に戻る</a>
+            <p class="section-heading__eyebrow">01 / CASE STUDY</p>
+            <h1>コスメ管理アプリ</h1>
+            <p class="case-hero__catch">手持ちのコスメを、ひとつの場所で管理する。</p>
+            <p class="case-hero__summary">コスメの使用期限や使用状況を管理するWebアプリ。身近な課題の発見から企画、UI設計、開発まで取り組みました。</p>
+            <dl class="case-overview">
+              <div><dt>制作形態</dt><dd>Webアプリ</dd></div>
+              <div><dt>担当</dt><dd>課題発見・企画立案・UI設計・開発</dd></div>
+              <div><dt>使用技術・ツール</dt><dd>Figma、Next.js、React、TypeScript、Codex</dd></div>
+            </dl>
+            <figure class="case-media case-media--hero">
+              <!-- 実際の画面を掲載するときは、下の仮画像を <img class="case-media__image" src="assets/画像名" alt="コスメ管理アプリの画面" /> に差し替えます。 -->
+              <div class="case-media__placeholder"><img src="assets/work-other.svg" alt="" /><span>アプリ画面をここに追加</span></div>
+              <figcaption>メインビジュアル用：実際のアプリ画面</figcaption>
+            </figure>
           </div>
-          <a class="detail__button" href="https://cosme-manager.vercel.app/" target="_blank" rel="noopener noreferrer">アプリを見る <span aria-hidden="true">↗</span></a>
+
+          <section class="case-section" aria-labelledby="cosme-background">
+            <div class="case-section__heading"><span>01 / BACKGROUND</span><h2 id="cosme-background">制作背景・課題</h2></div>
+            <div class="case-section__content"><p>複数のコスメを所有していると、購入日や開封日、使用期限を把握し続けることが難しい。自身の身近な困りごとを出発点に、必要な情報をまとめて確認できる方法を考えました。</p></div>
+          </section>
+
+          <section class="case-section" aria-labelledby="cosme-solution">
+            <div class="case-section__heading"><span>02 / SOLUTION</span><h2 id="cosme-solution">コンセプト・解決策</h2></div>
+            <div class="case-section__content">
+              <p>所有するコスメの情報を一元管理し、使用状況や期限を直感的に確認できる仕組みを目指しました。</p>
+              <h3>主な機能</h3>
+              <ul class="case-feature-list">
+                <li>コスメの登録</li>
+                <li>購入日・開封日・使用期限の管理</li>
+                <li>カテゴリ別の表示</li>
+                <li>ローカルストレージによるデータ保存</li>
+              </ul>
+            </div>
+          </section>
+
+          <section class="case-section" aria-labelledby="cosme-process">
+            <div class="case-section__heading"><span>03 / PROCESS</span><h2 id="cosme-process">制作過程・工夫</h2></div>
+            <div class="case-section__content">
+              <p>課題発見から企画立案、FigmaでのUI設計、Codexを活用した開発まで一貫して担当しました。日付と使用状況を同じ場所で確認できる情報設計を意識しています。</p>
+              <ol class="case-flow" aria-label="制作の流れ">
+                <li><span>01</span>課題を整理</li><li><span>02</span>企画・機能を検討</li><li><span>03</span>FigmaでUI設計</li><li><span>04</span>開発</li>
+              </ol>
+              <div class="case-gallery case-gallery--two">
+                <figure class="case-media"><div class="case-media__placeholder"><img src="assets/work-other.svg" alt="" /><span>アプリ画面</span></div><figcaption>実際のアプリ画面を追加</figcaption></figure>
+                <figure class="case-media"><div class="case-media__placeholder"><img src="assets/work-graphic.svg" alt="" /><span>Figmaの設計画面</span></div><figcaption>Figmaのデザイン画面を追加</figcaption></figure>
+              </div>
+            </div>
+          </section>
+
+          <section class="case-section" aria-labelledby="cosme-next">
+            <div class="case-section__heading"><span>04 / NEXT</span><h2 id="cosme-next">現状と今後</h2></div>
+            <div class="case-section__content"><p>現在はWebアプリとして公開しています。今後はデータベースの導入など、より継続的に利用しやすいサービスへの改善を検討しています。</p><a class="detail__button" href="https://cosme-manager.vercel.app/" target="_blank" rel="noopener noreferrer">公開アプリを見る <span aria-hidden="true">↗</span></a></div>
+          </section>
+          <a class="case-study__back-button" href="works.html">← 制作物一覧に戻る</a>
         </article>
       </main>
     </div>

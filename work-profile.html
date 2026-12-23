@@ -22,16 +22,71 @@
       </aside>
       <main class="main-content">
         <header class="topbar"><span>PROFILE / PORTFOLIO</span><a href="index.html#contact">CONTACT ↗</a></header>
-        <article class="detail">
-          <a class="back-link" href="works.html">← 制作物一覧に戻る</a>
-          <p class="section-heading__eyebrow">04 / WORKS</p>
-          <h1>プロフィールサイト</h1>
-          <p class="detail__lead">自身の活動や制作物、関心のある分野を伝えるために制作したWebサイト。チョコミントをモチーフとした配色を採用し、親しみやすさと情報の分かりやすさを意識して設計しました。</p>
-          <div class="detail__visual"><!-- 実際の作品画像に差し替えるときは、このsrcを変更してください。 --><img src="assets/work-other.svg" alt="" /></div>
-          <div class="detail__facts">
-            <section><h2>目的</h2><p>自身の活動や制作物、関心のある分野を伝えるために制作しました。</p></section>
-            <section><h2>デザイン</h2><p>チョコミントをモチーフとした配色で、親しみやすさと情報の分かりやすさを意識しました。</p></section>
+        <article class="case-study">
+          <div class="case-hero">
+            <a class="back-link" href="works.html">← 制作物一覧に戻る</a>
+            <p class="section-heading__eyebrow">04 / CASE STUDY</p>
+            <h1>プロフィールサイト</h1>
+            <p class="case-hero__catch">活動と制作を、分かりやすく伝える。</p>
+            <p class="case-hero__summary">自身の活動や制作物、関心のある分野を紹介するWebサイト。チョコミントをモチーフに、親しみやすさと情報の分かりやすさを意識して設計しました。</p>
+            <dl class="case-overview">
+              <div><dt>制作形態</dt><dd>プロフィールサイト</dd></div>
+              <div><dt>想定ユーザー</dt><dd>採用担当者など、経歴や制作経験を知りたい人</dd></div>
+              <div><dt>使用技術</dt><dd>HTML、CSS、JavaScript</dd></div>
+            </dl>
+            <figure class="case-media case-media--hero"><!-- トップページのスクリーンショットを掲載するときは仮画像を <img class="case-media__image" src="assets/画像名" alt="プロフィールサイトのトップページ" /> に差し替えます。 --><div class="case-media__placeholder"><img src="assets/work-other.svg" alt="" /><span>トップページの画像をここに追加</span></div><figcaption>メインビジュアル用：トップページのスクリーンショット</figcaption></figure>
           </div>
+
+          <section class="case-section" aria-labelledby="profile-background">
+            <div class="case-section__heading"><span>01 / PURPOSE</span><h2 id="profile-background">制作目的と課題</h2></div>
+            <div class="case-section__content"><p>自身の活動、制作物、関心のある分野を分かりやすく伝えることを目的に制作しました。採用担当者などが、短時間で概要をつかみ、気になった作品の詳細まで進める構成を考えました。</p></div>
+          </section>
+
+          <section class="case-section" aria-labelledby="profile-concept">
+            <div class="case-section__heading"><span>02 / CONCEPT</span><h2 id="profile-concept">デザインコンセプト</h2></div>
+            <div class="case-section__content">
+              <p>チョコミントをモチーフに、ミント系の背景とチョコレート色のアクセントを組み合わせました。親しみやすさと洗練された印象の両立を目指しています。</p>
+              <h3>使用しているカラーパレット</h3>
+              <ul class="case-palette" aria-label="サイトのカラーパレット">
+                <li><span class="case-palette__swatch case-palette__swatch--mint"></span><strong>Mint</strong><code>#dff4f8</code></li>
+                <li><span class="case-palette__swatch case-palette__swatch--teal"></span><strong>Teal</strong><code>#3a7275</code></li>
+                <li><span class="case-palette__swatch case-palette__swatch--chocolate"></span><strong>Chocolate</strong><code>#5e2a20</code></li>
+                <li><span class="case-palette__swatch case-palette__swatch--surface"></span><strong>Surface</strong><code>#f7fcfd</code></li>
+              </ul>
+            </div>
+          </section>
+
+          <section class="case-section" aria-labelledby="profile-structure">
+            <div class="case-section__heading"><span>03 / STRUCTURE</span><h2 id="profile-structure">情報設計と工夫</h2></div>
+            <div class="case-section__content">
+              <p>トップページで主要な制作物を紹介し、一覧から各作品の詳細へ進める構成にしました。</p>
+              <ol class="case-flow" aria-label="制作物を見る流れ"><li><span>01</span>トップページ</li><li><span>02</span>制作物一覧</li><li><span>03</span>個別の詳細ページ</li></ol>
+              <ul class="case-feature-list">
+                <li>チョコミントを意識したカラー設計</li>
+                <li>サイドバーによるナビゲーション</li>
+                <li>作品カードを用いた情報整理</li>
+                <li>PC・スマートフォンに対応した表示</li>
+              </ul>
+            </div>
+          </section>
+
+          <section class="case-section" aria-labelledby="profile-gallery">
+            <div class="case-section__heading"><span>04 / SCREENS</span><h2 id="profile-gallery">画面ギャラリー</h2></div>
+            <div class="case-section__content">
+              <p>トップページから作品詳細までの画面を掲載できる領域です。</p>
+              <div class="case-gallery case-gallery--three">
+                <figure class="case-media"><div class="case-media__placeholder"><img src="assets/work-other.svg" alt="" /><span>トップページ</span></div><figcaption>トップページの画像を追加</figcaption></figure>
+                <figure class="case-media"><div class="case-media__placeholder"><img src="assets/work-graphic.svg" alt="" /><span>制作物一覧</span></div><figcaption>制作物一覧の画像を追加</figcaption></figure>
+                <figure class="case-media"><div class="case-media__placeholder"><img src="assets/work-other.svg" alt="" /><span>詳細ページ</span></div><figcaption>作品詳細ページの画像を追加</figcaption></figure>
+              </div>
+            </div>
+          </section>
+
+          <section class="case-section" aria-labelledby="profile-outcome">
+            <div class="case-section__heading"><span>05 / OUTCOME</span><h2 id="profile-outcome">現在の形</h2></div>
+            <div class="case-section__content"><p>作品をカードと詳細ページに分け、概要から制作背景や担当内容へ進める構成にしています。このサイト自体も、制作物の一つとして継続して更新しています。</p></div>
+          </section>
+          <a class="case-study__back-button" href="works.html">← 制作物一覧に戻る</a>
         </article>
       </main>
     </div>
