@@ -5,23 +5,27 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <meta name="description" content="企画・UXデザイン・プロダクト開発に取り組むポートフォリオです。" />
     <title>Portfolio | Profile</title>
-    <link rel="stylesheet" href="styles.css?v=intro2" />
-    <script src="script.js?v=intro2" defer></script>
+    <link rel="stylesheet" href="styles.css?v=melt1" />
+    <script src="script.js?v=melt1" defer></script>
   </head>
   <body>
+    <svg class="site-intro__clip-defs" width="0" height="0" aria-hidden="true" focusable="false">
+      <defs><clipPath id="intro-melt-clip" clipPathUnits="userSpaceOnUse"><path id="intro-melt-path" d="M 0 0 H 3000 V 3000 H 0 Z" /></clipPath></defs>
+    </svg>
     <div class="site-intro" aria-hidden="true">
       <div class="site-intro__panel">
         <div class="site-intro__canvas">
-          <div class="site-intro__sprinkles"></div>
+          <div class="site-intro__chips"></div>
           <div class="site-intro__content">
             <p>PORTFOLIO</p>
             <div class="site-intro__title"><span>アイデアを、</span><span>使いたくなる体験に。</span></div>
           </div>
+          <p class="site-intro__scroll">SCROLL ↓</p>
         </div>
       </div>
     </div>
     <div class="site-shell" id="home">
-      <aside class="sidebar" aria-label="サイトナビゲーション">
+      <header class="sidebar" aria-label="サイトナビゲーション">
         <div class="sidebar__top">
           <a class="sidebar__brand" href="#home">PORTFOLIO</a>
           <button class="menu-toggle" type="button" aria-label="メニューを閉じる" aria-controls="site-nav" aria-expanded="true">
@@ -34,19 +38,12 @@
           <a class="sidebar__link" href="#about">ABOUT ME</a>
           <a class="sidebar__link" href="#works">WORKS</a>
           <a class="sidebar__link" href="#contact">CONTACT</a>
+          <a class="sidebar__link" href="https://github.com/slime-55" target="_blank" rel="noopener noreferrer" aria-label="GitHubを開く（新しいタブ）">GITHUB ↗</a>
         </nav>
         <small class="sidebar__copyright">© 2026</small>
-      </aside>
+      </header>
 
       <main class="main-content">
-        <header class="topbar">
-          <span>PROFILE / PORTFOLIO</span>
-          <div class="topbar__links">
-            <a href="https://github.com/slime-55" target="_blank" rel="noopener noreferrer" aria-label="GitHubを開く（新しいタブ）">GITHUB ↗</a>
-            <a href="#contact">CONTACT ↗</a>
-          </div>
-        </header>
-
         <section class="works" id="works" aria-labelledby="works-title">
           <div class="section-heading">
             <div>
