@@ -34,7 +34,7 @@
               <div><dt>提案</dt><dd>周囲の情報をまとめる暗記カードアプリ</dd></div>
               <div><dt>制作物</dt><dd>利用体験を伝える動画</dd></div>
             </dl>
-            <figure class="case-media case-media--hero"><!-- 動画の実際のサムネイルを掲載するときは仮画像を <img class="case-media__image" src="assets/画像名" alt="UX課題の動画のサムネイル" /> に差し替えます。 --><div class="case-media__placeholder"><img src="assets/work-graphic.svg" alt="" /><span>動画のサムネイルをここに追加</span></div><figcaption>メインビジュアル用：制作した動画のサムネイル</figcaption></figure>
+            <figure class="case-media case-media--hero"><img class="case-media__image" src="assets/ux-exercise-poster.png" alt="制作動画の冒頭画面。暗記カードの提案と利用場面を紹介" /><figcaption>制作した動画のサムネイル</figcaption></figure>
           </div>
 
           <section class="case-section" aria-labelledby="ux-theme">
@@ -67,15 +67,23 @@
           <section class="case-section" aria-labelledby="ux-video">
             <div class="case-section__heading"><span>05 / VIDEO</span><h2 id="ux-video">制作した動画</h2></div>
             <div class="case-section__content">
-              <!-- 動画ファイルが用意できたら、下の仮表示を <video controls preload="metadata" poster="assets/サムネイル画像"><source src="assets/動画ファイル" type="video/mp4" /></video> に差し替えます。 -->
-              <div class="case-video" data-video-slot><div class="case-media__placeholder"><img src="assets/work-graphic.svg" alt="" /><span>動画をここに埋め込む</span></div></div>
-              <p class="case-note">動画ファイルを追加すると、この領域で再生できるようになります。</p>
+              <div class="case-video" data-video-slot>
+                <video controls preload="metadata" playsinline poster="assets/ux-exercise-poster.png" aria-label="UX授業課題の制作動画">
+                  <source src="assets/ux-exercise-video.mp4" type="video/mp4" />
+                  お使いのブラウザでは動画を再生できません。<a href="assets/ux-exercise-video.mp4">動画ファイルを開く</a>
+                </video>
+              </div>
             </div>
           </section>
 
           <section class="case-section" aria-labelledby="ux-learning">
             <div class="case-section__heading"><span>06 / REFLECTION</span><h2 id="ux-learning">制作を通じた学び</h2></div>
-            <div class="case-section__content"><p class="case-note">具体的な振り返りは、制作時の記録を確認してから追記します。</p></div>
+            <div class="case-section__content">
+              <h3>ユーザー視点で課題を捉えること</h3>
+              <p>自分が作りたい機能を起点とするのではなく、ユーザーが日常生活の中で感じる不便や課題を起点として考えることの重要性を学びました。</p>
+              <h3>機能ではなく体験を設計すること</h3>
+              <p>便利な機能を提供するだけでなく、どのような場面で利用され、ユーザーの行動や気持ちがどう変化するのかまで考えることの重要性を学びました。</p>
+            </div>
           </section>
           <a class="case-study__back-button" href="works.html">← 制作物一覧に戻る</a>
         </article>
