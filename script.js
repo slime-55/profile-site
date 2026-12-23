@@ -58,3 +58,44 @@ const sectionObserver = new IntersectionObserver((entries) => {
 
 sections.forEach((section) => sectionObserver.observe(section));
 syncMenuButton();
+
+const hero = document.querySelector('.hero');
+const sprinkleLayer = hero?.querySelector('.hero__sprinkles');
+const reducedMotion = window.matchMedia('(prefers-reduced-motion: reduce)');
+
+if (hero && sprinkleLayer && !reducedMotion.matches) {
+  const colors = ['#edb5c0', '#f3d78b', '#94d9c3', '#c8b8df', '#ab7869'];
+  const count = Math.min(42, Math.max(20, Math.round(hero.clientWidth / 24)));
+  const random = (min, max) => min + Math.random() * (max - min);
+  const pieces = document.createDocumentFragment();
+
+  for (let i = 0; i < count; i += 1) {
+    const sprinkle = document.createElement('span');
+    const startAngle = random(-70, 70);
+    const spin = random(180, 460) * (Math.random() < .5 ? -1 : 1);
+    sprinkle.className = 'hero__sprinkle';
+    sprinkle.style.setProperty('--left', `${random(2, 98)}%`);
+    sprinkle.style.setProperty('--width', `${random(5, 8)}px`);
+    sprinkle.style.setProperty('--length', `${random(16, 27)}px`);
+    sprinkle.style.setProperty('--sprinkle-color', colors[Math.floor(Math.random() * colors.length)]);
+    sprinkle.style.setProperty('--duration', `${random(3.6, 4.2)}s`);
+    sprinkle.style.setProperty('--delay', `${random(0, .7)}s`);
+    sprinkle.style.setProperty('--drift', `${random(-42, 42)}px`);
+    sprinkle.style.setProperty('--travel', `${hero.clientHeight + 70}px`);
+    sprinkle.style.setProperty('--start-angle', `${startAngle}deg`);
+    sprinkle.style.setProperty('--end-angle', `${startAngle + spin}deg`);
+    pieces.appendChild(sprinkle);
+  }
+
+  sprinkleLayer.appendChild(pieces);
+  const stopSprinkles = () => {
+    window.clearTimeout(timer);
+    reducedMotion.removeEventListener('change', handleMotionChange);
+    sprinkleLayer.remove();
+  };
+  const handleMotionChange = () => {
+    if (reducedMotion.matches) stopSprinkles();
+  };
+  const timer = window.setTimeout(stopSprinkles, 5000);
+  reducedMotion.addEventListener('change', handleMotionChange);
+}

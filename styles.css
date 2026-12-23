@@ -36,7 +36,16 @@ button { font: inherit; }
 .topbar a { font-size: 13px; }
 .topbar a:hover, .section-heading a:hover { color: var(--color-accent); }
 
-.hero { position: relative; min-height: 550px; margin-top: 40px; border-radius: 26px; background: var(--color-surface); overflow: hidden; }
+.hero { position: relative; isolation: isolate; min-height: 550px; margin-top: 40px; border-radius: 26px; background: var(--color-surface); overflow: hidden; }
+.hero__sprinkles { position: absolute; inset: 0; z-index: 0; overflow: hidden; pointer-events: none; }
+.hero__sprinkle { position: absolute; top: -30px; left: var(--left); width: var(--width); height: var(--length); border-radius: 999px; background: var(--sprinkle-color); box-shadow: inset -1px -2px 0 rgb(40 28 25 / 12%); opacity: 0; transform-origin: center; animation: sprinkle-fall var(--duration) linear var(--delay) both; }
+.hero__eyebrow, .hero__intro, .hero__button, .hero__portrait { z-index: 1; }
+@keyframes sprinkle-fall {
+  0% { opacity: 0; transform: translate3d(0, 0, 0) rotate(var(--start-angle)); }
+  10% { opacity: .95; }
+  90% { opacity: .95; }
+  100% { opacity: 0; transform: translate3d(var(--drift), var(--travel), 0) rotate(var(--end-angle)); }
+}
 .hero__eyebrow { position: absolute; top: 130px; left: 50px; max-width: calc(100% - 320px); margin: 0; color: var(--color-accent); font: 700 36px/1.2 Inter, Arial, sans-serif; }
 .hero__intro { position: absolute; top: 300px; left: 53px; max-width: min(690px, calc(100% - 106px)); margin: 0; font-size: 18px; line-height: 1.7; }
 .hero__intro p { margin: 0; }
@@ -211,5 +220,6 @@ button { font: inherit; }
 
 @media (prefers-reduced-motion: reduce) {
   :root { scroll-behavior: auto; }
+  .hero__sprinkles { display: none; }
   .hero__button, .sidebar__link, .work-card__heading a, .back-link, .detail__button, .case-study__back-button { transition: none; }
 }
