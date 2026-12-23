@@ -5,8 +5,8 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <meta name="description" content="企画・UXデザイン・プロダクト開発に取り組むポートフォリオです。" />
     <title>Portfolio | Profile</title>
-    <link rel="stylesheet" href="styles.css?v=mint3" />
-    <script src="script.js?v=mint1" defer></script>
+    <link rel="stylesheet" href="styles.css?v=ar-thumb1" />
+    <script src="script.js?v=profile-preview1" defer></script>
   </head>
   <body>
     <svg class="site-intro__clip-defs" width="0" height="0" aria-hidden="true" focusable="false">
@@ -47,7 +47,7 @@
         <section class="works" id="works" aria-labelledby="works-title">
           <div class="section-heading">
             <div>
-              <p class="section-heading__eyebrow">01 / SELECTED WORKS</p>
+              <p class="section-heading__eyebrow">SELECTED WORKS</p>
               <h1 id="works-title">これまでの制作</h1>
             </div>
             <a href="works.html">すべて見る <span aria-hidden="true">↗</span></a>
@@ -61,10 +61,11 @@
               <p>コスメの使用期限や使用状況を管理するWebアプリ。自身の身近な課題をきっかけに、企画立案からFigmaを用いたUI設計、生成AIを活用した開発まで一貫して取り組みました。</p>
             </article>
             <article class="work-card">
-              <div class="work-card__visual">
-                <img src="assets/work-other.svg" alt="" />
-              </div>
-              <div class="work-card__heading"><h2><a href="work-ar.html">ARスタンプラリー</a></h2></div>
+              <a class="work-card__visual work-card__visual--ar" href="work-ar.html" aria-label="ARスタンプラリーの企画詳細を見る">
+                <img class="work-card__ar-logo" src="assets/ar/logo.png" alt="ARスタンプラリー公式ロゴ" width="1024" height="200" />
+                <img class="work-card__ar-mascot" src="assets/ar/mascot.webp" alt="" width="1000" height="1000" />
+              </a>
+              <div class="work-card__heading"><h2><a href="work-ar.html">大学祭でのARスタンプラリー企画</a></h2></div>
               <p>大学祭の来場者がARを活用しながらキャンパスを巡る企画。企画内容や必要な機能の検討を担当し、システム部・デザイン部と連携しながら実現に取り組みました。</p>
             </article>
             <article class="work-card">
@@ -78,7 +79,7 @@
         </section>
 
         <section class="info-section" id="about" aria-labelledby="about-title">
-          <p class="section-heading__eyebrow">02 / ABOUT ME</p>
+          <p class="section-heading__eyebrow">ABOUT ME</p>
           <h2 id="about-title">私について</h2>
           <div class="about__text">
             <p>東洋大学情報連携学部（INIAD）の2年生です。大学ではUXデザインとデータサイエンスを中心に学んでいます。</p>
@@ -97,9 +98,11 @@
         </section>
 
         <section class="info-section info-section--contact" id="contact" aria-labelledby="contact-title">
-          <p class="section-heading__eyebrow">03 / CONTACT</p>
+          <p class="section-heading__eyebrow">CONTACT</p>
           <h2 id="contact-title">お問い合わせ</h2>
+
           <p>email: <a href="mailto:akemi.sakano05@gmail.com">akemi.sakano05@gmail.com</a></p>
+          <p>github: <a href="https://github.com/akemi-sakano" target="_blank" rel="noopener noreferrer">github.com/akemi-sakano</a></p>
         </section>
       </main>
     </div>

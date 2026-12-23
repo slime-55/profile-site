@@ -208,3 +208,79 @@ button { font: inherit; }
   .site-intro { display: none; }
   .sidebar__link, .work-card__heading a, .back-link, .detail__button, .case-study__back-button { transition: none; }
 }
+
+/* AR stamp rally: official project assets */
+.ar-project-visual {
+  display: grid;
+  grid-template-columns: minmax(0, 1.1fr) minmax(0, .9fr);
+  align-items: center;
+  gap: clamp(12px, 3vw, 36px);
+  padding: clamp(20px, 4vw, 48px);
+  border-radius: 16px;
+  background: linear-gradient(120deg, #02badc 0%, #0876db 100%);
+}
+.ar-project-visual__logo,
+.ar-project-visual__mascot {
+  display: block;
+  width: 100%;
+  height: auto;
+  object-fit: contain;
+}
+.ar-project-visual__mascot { max-width: 340px; justify-self: center; }
+.ar-case-media { margin-top: 24px; }
+.ar-image-link { display: block; border-radius: 16px; }
+.ar-image-link .case-media__image { max-height: none; border: 1px solid var(--color-line); }
+@media (max-width: 540px) {
+  .ar-project-visual { grid-template-columns: 1fr; gap: 12px; }
+  .ar-project-visual__logo { width: 90%; justify-self: center; }
+  .ar-project-visual__mascot { width: 72%; }
+}
+
+/* AR project thumbnail */
+.work-card__visual--ar {
+  grid-template-columns: minmax(0, 1.35fr) minmax(0, 1fr);
+  gap: 8px;
+  padding: 10px 14px;
+  background: linear-gradient(120deg, #02badc 0%, #0876db 100%);
+}
+.work-card__visual--ar .work-card__ar-logo {
+  width: 100%;
+  height: auto;
+  object-fit: contain;
+}
+.work-card__visual--ar .work-card__ar-mascot {
+  width: 100%;
+  height: 110px;
+  object-fit: contain;
+}
+
+/* Profile website screen gallery — actual pages in miniature */
+.profile-screen-preview {
+  position: relative;
+  aspect-ratio: 1200 / 820;
+  overflow: hidden;
+  border: 1px solid var(--color-line);
+  border-radius: 12px;
+  background: var(--color-background);
+}
+.profile-screen-preview iframe {
+  display: block;
+  width: 1200px;
+  height: 820px;
+  border: 0;
+  transform: scale(var(--preview-scale, .2));
+  transform-origin: top left;
+  pointer-events: none;
+}
+.profile-screen-preview > a {
+  position: absolute;
+  inset: 0;
+  border-radius: inherit;
+}
+.profile-screen-preview > a:focus-visible { outline-offset: -4px; }
+.profile-screen-preview > a:hover { box-shadow: inset 0 0 0 2px var(--color-secondary); }
+
+/* Cosmetics app: dashboard and original design screenshot */
+.cosme-screen-link { display: block; border-radius: 16px; }
+.cosme-screen-link .case-media__image { border: 1px solid var(--color-line); max-height: none; }
+.cosme-design-media { margin-top: 24px; }

@@ -5,8 +5,8 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <meta name="description" content="プロフィールサイトの制作について紹介します。" />
     <title>プロフィールサイト | Portfolio</title>
-    <link rel="stylesheet" href="styles.css?v=mint1" />
-    <script src="script.js?v=mint1" defer></script>
+    <link rel="stylesheet" href="styles.css?v=profile-preview1" />
+    <script src="script.js?v=profile-preview1" defer></script>
   </head>
   <body>
     <div class="site-shell">
@@ -73,11 +73,29 @@
           <section class="case-section" aria-labelledby="profile-gallery">
             <div class="case-section__heading"><span>04 / SCREENS</span><h2 id="profile-gallery">画面ギャラリー</h2></div>
             <div class="case-section__content">
-              <p>トップページから作品詳細までの画面を掲載できる領域です。</p>
-              <div class="case-gallery case-gallery--three">
-                <figure class="case-media"><div class="case-media__placeholder"><img src="assets/work-other.svg" alt="" /><span>トップページ</span></div><figcaption>トップページの画像を追加</figcaption></figure>
-                <figure class="case-media"><div class="case-media__placeholder"><img src="assets/work-graphic.svg" alt="" /><span>制作物一覧</span></div><figcaption>制作物一覧の画像を追加</figcaption></figure>
-                <figure class="case-media"><div class="case-media__placeholder"><img src="assets/work-other.svg" alt="" /><span>詳細ページ</span></div><figcaption>作品詳細ページの画像を追加</figcaption></figure>
+              <p>トップページから制作物一覧、個別の作品詳細へと進める画面構成です。</p>
+              <div class="case-gallery case-gallery--three profile-screen-gallery">
+                <figure class="case-media">
+                  <div class="profile-screen-preview">
+                    <iframe src="index.html?preview=1" title="トップページのプレビュー" tabindex="-1" loading="lazy"></iframe>
+                    <a href="index.html" target="_blank" rel="noopener noreferrer" aria-label="トップページを開く（新しいタブ）"></a>
+                  </div>
+                  <figcaption>トップページ</figcaption>
+                </figure>
+                <figure class="case-media">
+                  <div class="profile-screen-preview">
+                    <iframe src="works.html?preview=1" title="制作物一覧のプレビュー" tabindex="-1" loading="lazy"></iframe>
+                    <a href="works.html" target="_blank" rel="noopener noreferrer" aria-label="制作物一覧を開く（新しいタブ）"></a>
+                  </div>
+                  <figcaption>制作物一覧</figcaption>
+                </figure>
+                <figure class="case-media">
+                  <div class="profile-screen-preview">
+                    <iframe src="work-ar.html?preview=1" title="ARスタンプラリー企画詳細のプレビュー" tabindex="-1" loading="lazy"></iframe>
+                    <a href="work-ar.html" target="_blank" rel="noopener noreferrer" aria-label="ARスタンプラリーの企画詳細を開く（新しいタブ）"></a>
+                  </div>
+                  <figcaption>作品詳細ページ</figcaption>
+                </figure>
               </div>
             </div>
           </section>

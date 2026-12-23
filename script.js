@@ -59,8 +59,9 @@ syncMenuButton();
 
 const intro = document.querySelector('.site-intro');
 const reducedMotion = window.matchMedia('(prefers-reduced-motion: reduce)');
+const isScreenPreview = new URLSearchParams(window.location.search).get('preview') === '1';
 
-if (intro && (reducedMotion.matches || (window.location.hash && window.location.hash !== '#home') || window.scrollY > 4)) {
+if (intro && (isScreenPreview || reducedMotion.matches || (window.location.hash && window.location.hash !== '#home') || window.scrollY > 4)) {
   intro.remove();
   document.querySelector('.site-intro__clip-defs')?.remove();
 } else if (intro) {
@@ -170,4 +171,20 @@ if (intro && (reducedMotion.matches || (window.location.hash && window.location.
   window.addEventListener('scroll', onScroll, { passive: true });
   reducedMotion.addEventListener('change', handleMotionChange);
   sectionLinks.forEach((link) => link.addEventListener('click', finishIntro));
+}
+
+
+/* Keep actual site screens proportional inside the portfolio gallery. */
+const screenPreviews = document.querySelectorAll('.profile-screen-preview');
+if (screenPreviews.length) {
+  const resizePreview = (preview) => {
+    preview.style.setProperty('--preview-scale', preview.clientWidth / 1200);
+  };
+  const previewObserver = new ResizeObserver((entries) => {
+    entries.forEach(({ target }) => resizePreview(target));
+  });
+  screenPreviews.forEach((preview) => {
+    resizePreview(preview);
+    previewObserver.observe(preview);
+  });
 }

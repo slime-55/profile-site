@@ -5,7 +5,7 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <meta name="description" content="コスメ管理アプリの制作について紹介します。" />
     <title>コスメ管理アプリ | Portfolio</title>
-    <link rel="stylesheet" href="styles.css?v=mint1" />
+    <link rel="stylesheet" href="styles.css?v=cosme-images1" />
     <script src="script.js?v=mint1" defer></script>
   </head>
   <body>
@@ -35,9 +35,10 @@
               <div><dt>使用技術・ツール</dt><dd>Figma、Next.js、React、TypeScript、Codex</dd></div>
             </dl>
             <figure class="case-media case-media--hero">
-              <!-- 実際の画面を掲載するときは、下の仮画像を <img class="case-media__image" src="assets/画像名" alt="コスメ管理アプリの画面" /> に差し替えます。 -->
-              <div class="case-media__placeholder"><img src="assets/work-other.svg" alt="" /><span>アプリ画面をここに追加</span></div>
-              <figcaption>メインビジュアル用：実際のアプリ画面</figcaption>
+              <a class="cosme-screen-link" href="assets/cosme-manager-thumbnail.png" target="_blank" rel="noopener noreferrer" aria-label="アプリのダッシュボード画面を拡大する（新しいタブ）">
+                <img class="case-media__image" src="assets/cosme-manager-thumbnail.png" alt="コスメ管理アプリのダッシュボード。登録コスメ数、使用期限が近いコスメ、期限切れのコスメをまとめて確認できる画面。" width="1200" height="420" />
+              </a>
+              <figcaption>公開アプリのダッシュボード画面</figcaption>
             </figure>
           </div>
 
@@ -67,10 +68,12 @@
               <ol class="case-flow" aria-label="制作の流れ">
                 <li><span>01</span>課題を整理</li><li><span>02</span>企画・機能を検討</li><li><span>03</span>FigmaでUI設計</li><li><span>04</span>開発</li>
               </ol>
-              <div class="case-gallery case-gallery--two">
-                <figure class="case-media"><div class="case-media__placeholder"><img src="assets/work-other.svg" alt="" /><span>アプリ画面</span></div><figcaption>実際のアプリ画面を追加</figcaption></figure>
-                <figure class="case-media"><div class="case-media__placeholder"><img src="assets/work-graphic.svg" alt="" /><span>Figmaの設計画面</span></div><figcaption>Figmaのデザイン画面を追加</figcaption></figure>
-              </div>
+              <figure class="case-media cosme-design-media">
+                <a class="cosme-screen-link" href="assets/cosme/figma-detail.png" target="_blank" rel="noopener noreferrer" aria-label="FigmaのUI設計画面を拡大する（新しいタブ）">
+                  <img class="case-media__image" src="assets/cosme/figma-detail.png" alt="Figmaで設計したコスメの詳細画面。使用期限までの残り日数、購入日、開封日などの情報を表示するデザイン。" width="1200" height="854" loading="lazy" />
+                </a>
+                <figcaption>FigmaでのUI設計：コスメ詳細・使用期限管理画面</figcaption>
+              </figure>
             </div>
           </section>
 

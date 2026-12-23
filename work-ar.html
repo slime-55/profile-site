@@ -5,7 +5,7 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <meta name="description" content="ARスタンプラリーの企画について紹介します。" />
     <title>ARスタンプラリー | Portfolio</title>
-    <link rel="stylesheet" href="styles.css?v=mint1" />
+    <link rel="stylesheet" href="styles.css?v=ar1" />
     <script src="script.js?v=mint1" defer></script>
   </head>
   <body>
@@ -34,7 +34,13 @@
               <div><dt>担当</dt><dd>企画内容・必要な機能の検討</dd></div>
               <div><dt>連携</dt><dd>システム部・デザイン部</dd></div>
             </dl>
-            <figure class="case-media case-media--hero"><!-- 写真を掲載するときは仮画像を <img class="case-media__image" src="assets/画像名" alt="大学祭のARスタンプラリーの様子" /> に差し替えます。 --><div class="case-media__placeholder"><img src="assets/work-other.svg" alt="" /><span>企画のメイン画像をここに追加</span></div><figcaption>メインビジュアル用：企画資料または当日の写真</figcaption></figure>
+            <figure class="case-media case-media--hero">
+              <div class="ar-project-visual">
+                <img class="ar-project-visual__logo" src="assets/ar/logo.png" alt="ARスタンプラリー公式ロゴ" width="1024" height="200" />
+                <img class="ar-project-visual__mascot" src="assets/ar/mascot.webp" alt="スマートフォンとスタンプを持つ企画紹介キャラクター" width="1000" height="1000" />
+              </div>
+              <figcaption>第9回赤羽台祭（2025年） ARスタンプラリー公式ロゴ・企画紹介イラスト</figcaption>
+            </figure>
           </div>
 
           <section class="case-section" aria-labelledby="ar-background">
@@ -44,7 +50,16 @@
 
           <section class="case-section" aria-labelledby="ar-concept">
             <div class="case-section__heading"><span>02 / CONCEPT</span><h2 id="ar-concept">コンセプト・解決策</h2></div>
-            <div class="case-section__content"><p>AR技術を活用し、来場者が楽しみながらキャンパスを巡る体験を提供することをコンセプトにしました。</p><p>体験の内容だけでなく、実現に必要なシステム機能も企画段階から検討しました。</p></div>
+            <div class="case-section__content">
+              <p>AR技術を活用し、来場者が楽しみながらキャンパスを巡る体験を提供することをコンセプトにしました。</p>
+              <p>体験の内容だけでなく、実現に必要なシステム機能も企画段階から検討しました。</p>
+              <figure class="case-media ar-case-media">
+                <a class="ar-image-link" href="assets/ar/checkpoint-map.png" target="_blank" rel="noopener noreferrer" aria-label="スタンプ設置場所マップを拡大する（新しいタブ）">
+                  <img class="case-media__image" src="assets/ar/checkpoint-map.png" alt="赤羽台キャンパスと赤羽駅周辺の商業施設に設けられたチェックポイントのマップ" width="3496" height="2480" loading="lazy" />
+                </a>
+                <figcaption>スタンプ設置場所マップ（赤羽台キャンパス・赤羽駅周辺）</figcaption>
+              </figure>
+            </div>
           </section>
 
           <section class="case-section" aria-labelledby="ar-process">
@@ -54,11 +69,12 @@
               <ol class="case-flow" aria-label="企画の流れ">
                 <li><span>01</span>企画内容を検討</li><li><span>02</span>必要な機能を整理</li><li><span>03</span>他部署と連携</li><li><span>04</span>企画の実現</li>
               </ol>
-              <div class="case-gallery case-gallery--three">
-                <figure class="case-media"><div class="case-media__placeholder"><img src="assets/work-other.svg" alt="" /><span>システム画面</span></div><figcaption>実際のシステム画面を追加</figcaption></figure>
-                <figure class="case-media"><div class="case-media__placeholder"><img src="assets/work-graphic.svg" alt="" /><span>企画説明資料</span></div><figcaption>企画説明資料を追加</figcaption></figure>
-                <figure class="case-media"><div class="case-media__placeholder"><img src="assets/work-other.svg" alt="" /><span>大学祭当日の写真</span></div><figcaption>当日の写真を追加</figcaption></figure>
-              </div>
+              <figure class="case-media ar-case-media">
+                <a class="ar-image-link" href="assets/ar/ar-experience.jpg" target="_blank" rel="noopener noreferrer" aria-label="スタンプ台紙とAR体験画面を拡大する（新しいタブ）">
+                  <img class="case-media__image" src="assets/ar/ar-experience.jpg" alt="左：実際のデジタルスタンプ台紙。右：スマートフォンのカメラをかざすとキャラクターが現れるAR体験画面。" width="1920" height="1080" loading="lazy" />
+                </a>
+                <figcaption>実際のスタンプ台紙とAR体験画面（第9回赤羽台祭の企画資料）</figcaption>
+              </figure>
             </div>
           </section>
 
