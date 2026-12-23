@@ -1,0 +1,60 @@
+<!doctype html>
+<html lang="ja">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="description" content="企画・UXデザイン・プロダクト開発の制作物一覧です。" />
+    <title>制作物一覧 | Portfolio</title>
+    <link rel="stylesheet" href="styles.css" />
+    <script src="script.js" defer></script>
+  </head>
+  <body>
+    <div class="site-shell">
+      <aside class="sidebar" aria-label="サイトナビゲーション">
+        <div class="sidebar__top">
+          <a class="sidebar__brand" href="index.html#home">PORTFOLIO</a>
+          <button class="menu-toggle" type="button" aria-label="メニューを閉じる" aria-controls="site-nav" aria-expanded="true"><span></span><span></span><span></span></button>
+        </div>
+        <nav class="sidebar__nav" id="site-nav" aria-label="メインメニュー">
+          <a class="sidebar__link" href="index.html#home">HOME</a>
+          <a class="sidebar__link" href="index.html#about">ABOUT ME</a>
+          <a class="sidebar__link is-active" href="works.html" aria-current="page">WORKS</a>
+          <a class="sidebar__link" href="index.html#contact">CONTACT</a>
+        </nav>
+        <small class="sidebar__copyright">© 2026</small>
+      </aside>
+      <main class="main-content">
+        <header class="topbar"><span>PROFILE / PORTFOLIO</span><a href="index.html#contact">CONTACT ↗</a></header>
+        <section class="works works--all" aria-labelledby="works-title">
+          <div class="section-heading">
+            <div><p class="section-heading__eyebrow">01 / ALL WORKS</p><h1 id="works-title">制作物一覧</h1></div>
+          </div>
+          <p class="page-intro">企画・デザイン・開発に関わる制作物を紹介します。</p>
+          <div class="works__list">
+            <article class="work-card">
+              <div class="work-card__visual"><!-- 作品画像はこのsrcを差し替えて追加できます。 --><img src="assets/work-other.svg" alt="" /></div>
+              <div class="work-card__heading"><h2><a href="work-cosme.html">コスメ管理アプリ</a></h2></div>
+              <p>コスメの使用期限や使用状況を管理するWebアプリ。自身の身近な課題をきっかけに、企画立案からFigmaを用いたUI設計、生成AIを活用した開発まで一貫して取り組みました。</p>
+            </article>
+            <article class="work-card">
+              <div class="work-card__visual"><img src="assets/work-other.svg" alt="" /></div>
+              <div class="work-card__heading"><h2><a href="work-ar.html">ARスタンプラリー</a></h2></div>
+              <p>大学祭の来場者がARを活用しながらキャンパスを巡る企画。企画内容や必要な機能の検討を担当し、システム部・デザイン部と連携しながら実現に取り組みました。</p>
+            </article>
+            <article class="work-card">
+              <div class="work-card__visual"><img src="assets/work-graphic.svg" alt="" /></div>
+              <div class="work-card__heading"><h2><a href="work-ux.html">UX授業課題</a></h2></div>
+              <p>「誰かにとって何かが少し良くなる体験」をテーマに、周囲の情報をまとめることができる暗記カードアプリを提案し、その利用体験を伝える動画を制作しました。</p>
+            </article>
+            <article class="work-card">
+              <div class="work-card__visual"><img src="assets/work-other.svg" alt="" /></div>
+              <div class="work-card__heading"><h2><a href="work-profile.html">プロフィールサイト</a></h2></div>
+              <p>自身の活動や制作物、関心のある分野を伝えるために制作したWebサイト。チョコミントをモチーフとした配色を採用し、親しみやすさと情報の分かりやすさを意識して設計しました。</p>
+            </article>
+          </div>
+          <a class="back-link" href="index.html#works">← トップページに戻る</a>
+        </section>
+      </main>
+    </div>
+  </body>
+</html>

@@ -3,7 +3,7 @@
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <meta name="description" content="プロフィールと制作物を紹介するポートフォリオサイトです。" />
+    <meta name="description" content="企画・UXデザイン・プロダクト開発に取り組むポートフォリオです。" />
     <title>Portfolio | Profile</title>
     <link rel="stylesheet" href="styles.css" />
     <script src="script.js" defer></script>
@@ -36,15 +36,12 @@
         <section class="hero" aria-labelledby="hero-label">
           <p class="hero__eyebrow" id="hero-label">アイデアを、使いたくなる体験に。</p>
           <div class="hero__intro">
-            <p>UI/UXデザインやWeb開発を学びながら、</p>
-            <p>ユーザーの課題を解決するプロダクトづくりに取り組んでいます。</p>
+            <p>大学でUXとデータサイエンスを学びながら、企画・デザイン・テクノロジーを通じて、人々の課題を解決するプロダクトづくりに取り組んでいます。</p>
           </div>
           <a class="hero__button" href="https://github.com/slime-55" target="_blank" rel="noopener noreferrer" aria-label="GitHubを開く（新しいタブ）">Github <span aria-hidden="true">→</span></a>
 
           <div class="hero__portrait" aria-label="プロフィール写真">
             <img class="hero__portrait-ring" src="assets/アイコン.png" alt="" />
-          </div>
-          <div class="hero__role" aria-hidden="true">
           </div>
         </section>
 
@@ -54,29 +51,30 @@
               <p class="section-heading__eyebrow">01 / SELECTED WORKS</p>
               <h1 id="works-title">これまでの制作</h1>
             </div>
-            <a href="#works-list">すべて見る <span aria-hidden="true">↗</span></a>
+            <a href="works.html">すべて見る <span aria-hidden="true">↗</span></a>
           </div>
           <div class="works__list" id="works-list">
             <article class="work-card">
               <div class="work-card__visual">
-                <img src="assets/work-graphic.svg" alt="" />
+                <!-- 作品画像を追加するときは、この装飾画像のsrcを差し替えてください。 -->
+                <img src="assets/work-other.svg" alt="" />
               </div>
-              <div class="work-card__heading"><h2>＞UXの授業課題</h2></div>
-              <p>「誰かにとって何かが少し良くなる体験」をテーマに、UXの授業で動画を制作。周囲の情報をまとめることができる暗記カードアプリを提案</p>
+              <div class="work-card__heading"><h2><a href="work-cosme.html">コスメ管理アプリ</a></h2></div>
+              <p>コスメの使用期限や使用状況を管理するWebアプリ。自身の身近な課題をきっかけに、企画立案からFigmaを用いたUI設計、生成AIを活用した開発まで一貫して取り組みました。</p>
             </article>
             <article class="work-card">
               <div class="work-card__visual">
                 <img src="assets/work-other.svg" alt="" />
               </div>
-              <div class="work-card__heading"><h2>＞プロフィールサイト</h2></div>
-              <p>このサイト</p>
+              <div class="work-card__heading"><h2><a href="work-ar.html">ARスタンプラリー</a></h2></div>
+              <p>大学祭の来場者がARを活用しながらキャンパスを巡る企画。企画内容や必要な機能の検討を担当し、システム部・デザイン部と連携しながら実現に取り組みました。</p>
             </article>
-             <article class="work-card">
+            <article class="work-card">
               <div class="work-card__visual">
-                <img src="assets/work-other.svg" alt="" />
+                <img src="assets/work-graphic.svg" alt="" />
               </div>
-              <div class="work-card__heading"><h2>＞コスメ管理アプリ</h2></div>
-              <p>コスメの使用状況や使用期限を把握しやすくするためのWebアプリ。<br>FigmaによるUI設計から、Next.js・TypeScriptを用いた開発まで取り組みました。</p>
+              <div class="work-card__heading"><h2><a href="work-ux.html">UX授業課題</a></h2></div>
+              <p>「誰かにとって何かが少し良くなる体験」をテーマに、周囲の情報をまとめることができる暗記カードアプリを提案し、その利用体験を伝える動画を制作しました。</p>
             </article>
           </div>
         </section>
@@ -84,8 +82,20 @@
         <section class="info-section" id="about" aria-labelledby="about-title">
           <p class="section-heading__eyebrow">02 / ABOUT ME</p>
           <h2 id="about-title">私について</h2>
-          <p>東洋大学情報連携学部（INIAD）の2年生です。大学ではプログラミングやデータサイエンス、UXを主に学んでいます。また、基本情報技術者試験に合格しており、現在も技術的な知識やスキルの習得に取り組んでいます。<br>特に、UI/UXデザインやWebアプリケーション開発、生成AIを活用したサービス開発に興味があります。技術そのものだけでなく、ユーザーの課題を発見し、それを解決するプロダクトを企画・開発することにも関心があります。
-将来的には、プロダクトエンジニア、UXデザイナー、プロダクトマネージャー（PdM）など、ユーザー視点と技術的な知識の両方を活かせる職種を目指しています。  </p>
+          <div class="about__text">
+            <p>東洋大学情報連携学部（INIAD）の2年生です。大学ではUXデザインとデータサイエンスを中心に学んでいます。</p>
+            <p>「どうすれば、もっと良い体験を生み出せるか」を考えることが好きで、個人でのWebアプリ開発や大学祭実行委員会での企画・運営に取り組んできました。</p>
+            <p>大学祭実行委員会では企画部長を務め、9つの企画の進捗管理や企画リーダーのサポートを担当しました。</p>
+            <p>現在は、Figmaを用いたUI/UXデザインや生成AIを活用したプロトタイピングに力を入れています。将来は、ユーザーのニーズを捉え、アイデアを価値のあるプロダクトとして形にできる人を目指しています。</p>
+          </div>
+          <div class="skills" aria-labelledby="skills-title">
+            <h3 id="skills-title">SKILLS</h3>
+            <dl class="skills__list">
+              <div><dt>デザイン</dt><dd>Figma</dd></div>
+              <div><dt>開発</dt><dd>HTML、CSS、JavaScript、Python</dd></div>
+              <div><dt>資格</dt><dd>基本情報技術者、TOEIC L&amp;R 665点</dd></div>
+            </dl>
+          </div>
         </section>
 
         <section class="info-section info-section--contact" id="contact" aria-labelledby="contact-title">
